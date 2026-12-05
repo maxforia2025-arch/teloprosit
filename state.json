@@ -415,8 +415,9 @@
   "posture_stomach_full",
   "chelust_shchelkaet",
   "suhaya_kozha_zimoy",
-  "breath_hold_screen"
+  "breath_hold_screen",
+  "neck_forward_head"
  ],
- "last_post_id": "breath_hold_screen",
- "last_run": "2026-12-04T19:39:43Z"
+ "last_post_id": "neck_forward_head",
+ "last_run": "2026-12-05T00:38:19Z"
 }
