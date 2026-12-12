@@ -436,8 +436,9 @@
   "eyes_heavy_screen",
   "tvorog_gorlo_koma",
   "squint_reading",
-  "sleepy_after_lunch_walk"
+  "sleepy_after_lunch_walk",
+  "eyes_dry_focus_far"
  ],
- "last_post_id": "sleepy_after_lunch_walk",
- "last_run": "2026-12-12T04:02:09Z"
+ "last_post_id": "eyes_dry_focus_far",
+ "last_run": "2026-12-12T09:09:59Z"
 }
