@@ -462,8 +462,9 @@
   "eyes_twitch_light",
   "restless_sleep_warm",
   "krasnyy_flag_glotanie",
-  "chihanie_na_svet"
+  "chihanie_na_svet",
+  "eye_twitch_light"
  ],
- "last_post_id": "chihanie_na_svet",
- "last_run": "2026-12-20T10:32:32Z"
+ "last_post_id": "eye_twitch_light",
+ "last_run": "2026-12-20T16:01:34Z"
 }
