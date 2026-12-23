@@ -470,8 +470,9 @@
   "jaw_click_chew",
   "krasnyy_flag_rodinka",
   "blink_rate_reminder",
-  "weekend_sleep_debt"
+  "weekend_sleep_debt",
+  "warm_light_evening_signal"
  ],
- "last_post_id": "weekend_sleep_debt",
- "last_run": "2026-12-22T22:44:08Z"
+ "last_post_id": "warm_light_evening_signal",
+ "last_run": "2026-12-23T11:57:41Z"
 }
