@@ -484,8 +484,9 @@
   "potyagushki_utrom",
   "night_wake_same_hour",
   "sighing_relief_stretch",
-  "morning_stiff_first_steps"
+  "morning_stiff_first_steps",
+  "vzglyad_v_okno_utrom"
  ],
- "last_post_id": "morning_stiff_first_steps",
- "last_run": "2026-12-27T17:18:44Z"
+ "last_post_id": "vzglyad_v_okno_utrom",
+ "last_run": "2026-12-27T21:53:11Z"
 }
